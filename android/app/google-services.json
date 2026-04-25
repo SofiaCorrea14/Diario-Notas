@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "934711848911",
+    "project_id": "diario-notas",
+    "storage_bucket": "diario-notas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934711848911:android:e8a3037bb8afb39efeacba",
+        "android_client_info": {
+          "package_name": "com.example.diario_notas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2LA-qft9mu4aNs0qH7beqII2-JUFgtGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
